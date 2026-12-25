@@ -1,0 +1,14 @@
+- [x] Step 1: Seed the in-memory recipe store with the four specified recipes. **Produce:** initialized recipe data and store tests. **Test:** verify all four recipes load, store operations work, and reset restores seeds; run `npm test` in `backend/`.
+  - Note: Seed recipes use a fixed `createdAt` timestamp of `2026-01-01T00:00:00.000Z`.
+- [x] Step 2: Implement `GET /api/recipes` and category filtering. **Produce:** recipe list endpoint. **Test:** verify the full list and each valid category; an unsupported category returns `400`; run backend tests.
+- [x] Step 3: Implement `GET /api/recipes/:id`. **Produce:** single-recipe endpoint. **Test:** verify a found recipe returns `200` and a missing ID returns `404`; run backend tests.
+- [x] Step 4: Implement `POST /api/recipes` with validation. **Produce:** create endpoint returning `201`, with server-generated ID and creation time. **Test:** verify valid creation and invalid, missing, and overlong fields; run backend tests.
+- [x] Step 5: Implement `PUT /api/recipes/:id`. **Produce:** full update of editable fields; preserve `id` and `createdAt`. **Test:** verify updates, validation errors, missing IDs, and preserved fields; run backend tests.
+- [x] Step 6: Implement `DELETE /api/recipes/:id`. **Produce:** delete endpoint returning `204`. **Test:** verify successful deletion and `404` for a missing ID; run the complete backend test suite.
+- [x] Step 7: Add frontend API helpers for list/filter, detail, create, update, and delete. **Produce:** all backend calls in `frontend/src/api.js` with server errors surfaced. **Test:** exercise each helper against the running backend; run `npm run lint` and `npm run build` in `frontend/`.
+- [x] Step 8: Build the recipe browser and category filter. **Produce:** list view with loading, error, and empty states. **Test:** check each category, empty results, and backend-unavailable behavior; run frontend lint/build and verify in the browser.
+- [x] Step 9: Add the recipe detail view. **Produce:** a view of ingredients and steps with a way back to the list. **Test:** open and return from each seeded recipe; run frontend lint/build and verify in the browser.
+- [x] Step 10: Add recipe creation. **Produce:** accessible form with saving state and server validation messages. **Test:** create a valid recipe and check invalid inputs; run frontend lint/build and verify the new recipe appears.
+- [x] Step 11: Add recipe editing and deletion. **Produce:** edit and delete actions for a recipe. **Test:** save edits, cancel, delete, and check server errors; run frontend lint/build and verify in the browser.
+  - Note: Reused `RecipeForm` for both create and edit, and surfaced update/delete API errors with accessible alerts.
+- [x] Step 12: Verify the integrated app. **Produce:** complete browse/filter, view, add, edit, and delete flow. **Test:** run backend tests and frontend lint/build, complete the flow in the browser, and check the browser console.
